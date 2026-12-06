@@ -8,7 +8,7 @@
 
 Build command-line applications with command attributes, typed input and console output.
 
-[Documentation](https://raxos.dev/terminal/) | [Packagist](https://packagist.org/packages/raxos/terminal) | [Raxos](https://github.com/basmilius/raxos)
+[Documentation](https://raxos.dev/terminal/) | [Packagist](https://packagist.org/packages/raxos/terminal) | [Raxos](https://github.com/RaxosPHP/workspace)
 
 - Named commands with positional arguments and options.
 - Generated help, middleware and optional container injection.
@@ -68,13 +68,13 @@ Save the example as `console.php` in your application root and run `php console.
 Run this library's Pest suite from the Raxos workspace:
 
 ```sh
-git clone --recurse-submodules https://github.com/basmilius/raxos.git
+git clone --recurse-submodules https://github.com/RaxosPHP/workspace.git
 cd raxos
 composer install
 vendor/bin/pest --testsuite=terminal
 ```
 
-See [Testing Raxos](https://github.com/basmilius/raxos/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
+See [Testing Raxos](https://github.com/RaxosPHP/workspace/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
 
 ## License
 
